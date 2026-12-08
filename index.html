@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Antarjyoti Growth Kundli</title>
+<meta name="claude:search" content="A performance marketing proposal for the Antarjyoti Inner Light Report, designed as a night-sky horoscope reading. It maps nine grahas to nine ad levers, reads the funnel as a kundli with doshas, lets you split budget on a Rahu and Ketu axis with example numbers, shows ad concepts in phone frames, a sample weekly ads report, a festival launch calendar, investment options and a sankalp sign-off.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;500;600;700&family=Kalam:wght@400;700&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+/* VOICE: reverent, confident, a little theatrical; two growth partners reading a chart for two Vedic teachers.
+   IDEA: a Janam Patrika for their ads: night sky, the Navagraha as nine ad levers, Rahu (new seekers) and Ketu (retargeting) as the budget axis.
+   PICTURE: a slowly turning gold zodiac wheel with nine glowing grahas in the opening; a red-ink kundli on patrika paper; a draggable Rahu–Ketu axis.
+   COLOUR and TYPE: indigo midnight, temple gold, kumkum red, patrika paper. Marcellus + Tiro Devanagari for display, Mukta for reading, Kalam for the astrologer's notes.
+   LAYOUT: full-bleed night and paper bands that alternate like pages of a patrika; every section ends with what we do about it. */
+:root{color-scheme:dark;
+  --sky:#0E0A1F;--sky2:#1A1236;--sky3:#26194A;--gold:#E8B54A;--gold2:#F6D98C;--kum:#B8261B;--kum2:#E2533F;--saff:#E8792B;
+  --paper:#F6E7C8;--paper2:#EFD9AE;--ink:#2C140C;--inkm:#6B4A33;--star:#EDE6FF;--mist:#B9AEDB;--teal:#33C2AE;
+  --fd:"Marcellus",Georgia,serif;--fdv:"Tiro Devanagari Hindi",Georgia,serif;--fb:"Mukta","Segoe UI",system-ui,sans-serif;--fh:"Kalam","Segoe Print",cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--sky);color:var(--star);font:17px/1.6 var(--fb);overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(18px,4vw)}
+.band{padding-block:clamp(64px,9vw,120px);position:relative}
+h1,h2,h3{font-family:var(--fd);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,52px)}
+h3{font-size:clamp(21px,2.3vw,27px)}
+p{margin:0}
+.dv{font-family:var(--fdv);color:var(--gold);font-size:clamp(15px,1.5vw,18px);letter-spacing:.02em}
+.lede{font-size:clamp(17px,1.5vw,19.5px);color:var(--mist);max-width:62ch;margin-top:16px}
+.note{font-family:var(--fh);font-weight:700;line-height:1.15}
+.sky{background:radial-gradient(1200px 600px at 80% -10%,#2B1C57 0,transparent 60%),radial-gradient(900px 500px at 0% 110%,#3A0F1A 0,transparent 60%),var(--sky)}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 33% 72%,#fff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 58% 28%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 76% 64%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 90% 14%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 22% 46%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 66% 88%,#fff 50%,transparent 51%),radial-gradient(1.3px 1.3px at 45% 8%,#fff 50%,transparent 51%);opacity:.55}
+.patrika{background:var(--paper);color:var(--ink)}
+.patrika .lede{color:var(--inkm)}
+.patrika .dv{color:var(--kum)}
+.frame-red{position:relative}
+.frame-red::before{content:"";position:absolute;inset:14px;border:2px solid var(--kum);outline:1px solid var(--kum);outline-offset:5px;pointer-events:none;opacity:.55}
+
+/* agency + nav */
+.agency{background:#09061A;border-bottom:1px solid rgba(232,181,74,.18);font-size:13.5px;color:var(--mist)}
+.agency .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-block:10px}
+.ag{display:flex;align-items:center;gap:10px;margin-right:auto}
+.ag i{font-style:normal;width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--gold),var(--saff));color:var(--sky);display:grid;place-items:center;font-family:var(--fd);font-weight:700}
+.ag b{color:var(--star);font-family:var(--fd);font-size:16px;font-weight:400}
+.agency span em{font-style:normal;color:var(--gold);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-right:5px}
+.nav{position:sticky;top:0;z-index:30;background:rgba(14,10,31,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(232,181,74,.15)}
+.nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+.nav a{flex:none;color:var(--mist);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:999px}
+.nav a:hover,.nav a:focus-visible{background:rgba(232,181,74,.14);color:#fff;outline:none}
+
+/* HERO */
+.hero{min-height:min(92vh,880px);display:grid;align-items:center;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(40px,6.4vw,84px);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--saff));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{margin-top:20px;font-size:clamp(17px,1.7vw,21px);color:#D8CFF2;max-width:44ch}
+.who{margin-top:30px;display:grid;gap:10px;max-width:520px}
+.who div{display:grid;grid-template-columns:120px 1fr;gap:12px;border-top:1px solid rgba(232,181,74,.22);padding-top:10px;font-size:15px}
+.who dt,.who span{color:var(--gold)}
+.who b{font-weight:600;color:#fff}
+.chips{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid rgba(232,181,74,.45);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--gold2)}
+.wheel{position:relative;aspect-ratio:1;width:min(560px,100%);justify-self:center}
+.wheel svg{position:absolute;inset:0;width:100%;height:100%}
+.spin{animation:spin 160s linear infinite;transform-origin:50% 50%}
+.orbit{animation:spin 60s linear infinite reverse;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle,#FFF3D6 0,#F2C86B 30%,#C8691F 62%,transparent 72%);display:grid;place-items:center;filter:drop-shadow(0 0 40px rgba(242,200,107,.55))}
+.core img{width:62%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.scrollcue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:var(--mist);z-index:2}
+
+/* KUNDLI */
+.k-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;margin-top:36px}
+.kundli{background:#FBF1DC;border:2px solid var(--kum);padding:14px;box-shadow:0 30px 60px -30px rgba(44,20,12,.6)}
+.kundli svg{display:block;width:100%;height:auto}
+.k-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:14px;color:var(--inkm)}
+.k-legend span{display:inline-flex;gap:6px;align-items:center}
+.k-legend i{width:11px;height:11px;border-radius:50%}
+.houses{display:grid;gap:0;border-top:1px solid #D8BF93}
+.h{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid #D8BF93}
+.h .n{font-family:var(--fdv);color:var(--kum);font-size:20px}
+.h b{font-weight:600}
+.h p{font-size:14.5px;color:var(--inkm)}
+.tag{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.t-ok{background:#D9F1EA;color:#0E6E62}.t-bad{background:#F8D6CF;color:var(--kum)}.t-b{background:#F6E2B0;color:#7A5200}
+
+/* DOSHA */
+.doshas{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.dosha{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(232,181,74,.28);border-radius:18px;padding:26px 24px 22px}
+.seal{position:absolute;top:-18px;right:20px;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#E2533F,#8E1A12);color:#FFE7C2;display:grid;place-items:center;font-family:var(--fdv);font-size:15px;box-shadow:0 8px 18px rgba(0,0,0,.4);border:2px dashed rgba(255,231,194,.55);transform:rotate(-12deg)}
+.dosha small{color:var(--gold);font-weight:700;letter-spacing:.04em}
+.dosha h3{margin-top:6px}
+.dosha p{color:#D3CAEE;font-size:15.5px;margin-top:10px}
+.owner{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.own{font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 12px}
+.own.us{background:var(--gold);color:var(--sky)}.own.you{background:rgba(255,255,255,.12);color:var(--star);border:1px solid rgba(255,255,255,.25)}
+.owner .note{color:var(--gold2);font-size:18px}
+.scopebar{margin-top:34px;border:1px dashed rgba(232,181,74,.5);border-radius:14px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:15px;color:var(--mist)}
+.scopebar b{color:var(--gold2);font-family:var(--fd);font-weight:400;font-size:19px}
+
+/* NAVAGRAHA */
+.grahas{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g{position:relative;border-radius:18px;padding:22px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);overflow:hidden;transition:transform .25s,border-color .25s}
+.g:hover{transform:translateY(-3px);border-color:rgba(232,181,74,.5)}
+.orb{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-family:var(--fdv);font-size:24px;color:#1A0F08;box-shadow:0 0 30px -4px var(--c);background:radial-gradient(circle at 35% 30%,#fff 0,var(--c) 55%,#000 140%)}
+.g h3{margin-top:14px;font-size:22px}
+.g .lev{color:var(--gold);font-weight:700;font-size:14.5px;margin-top:2px}
+.g p{color:#CFC6EA;font-size:15px;margin-top:8px}
+.g.hl{background:linear-gradient(160deg,rgba(184,38,27,.28),rgba(232,181,74,.12));border-color:rgba(232,181,74,.5)}
+
+/* AXIS */
+.axis{margin-top:40px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:stretch}
+.ax-card{background:#FBF1DC;border:2px solid var(--kum);border-radius:4px;padding:26px;color:var(--ink)}
+.ends{display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+.ends div{display:grid;gap:2px}
+.ends .sym{font-size:34px;line-height:1;color:var(--kum)}
+.ends b{font-family:var(--fd);font-weight:400;font-size:22px}
+.ends small{color:var(--inkm);font-size:13.5px;max-width:20ch}
+.ends .r{text-align:right;justify-items:end}
+.track{position:relative;margin:22px 0 8px;height:14px;border-radius:999px;background:linear-gradient(90deg,var(--kum) 0 var(--p),#3A2A6E var(--p) 100%)}
+.track input{position:absolute;inset:-14px 0;width:100%;opacity:0;cursor:ew-resize;margin:0}
+.knob{position:absolute;top:50%;left:var(--p);width:34px;height:34px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF3D6,var(--gold) 60%,#8A5A00);box-shadow:0 0 0 6px rgba(232,181,74,.25),0 6px 14px rgba(0,0,0,.3);pointer-events:none}
+.track input:focus-visible+.knob{box-shadow:0 0 0 6px rgba(184,38,27,.45)}
+.split{display:flex;justify-content:space-between;font-weight:700;font-size:15px}
+.sl{display:grid;gap:4px;margin-top:20px;font-weight:600;font-size:15px}
+.sl .row{display:flex;justify-content:space-between;gap:10px}
+.sl output{color:var(--kum);font-weight:700;white-space:nowrap}
+.sl input{width:100%;accent-color:var(--kum);height:28px}
+.pred{color:var(--star);background:linear-gradient(160deg,#2B1C57,#160F33);border:1px solid rgba(232,181,74,.35);border-radius:18px;padding:26px;display:grid;gap:14px;align-content:start}
+.pred .big{font-family:var(--fd);font-size:clamp(34px,4.6vw,54px);color:var(--gold2);line-height:1}
+.pred .k{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(232,181,74,.18);padding-bottom:9px;font-size:15.5px}
+.pred .k b{font-variant-numeric:tabular-nums;white-space:nowrap;color:#fff}
+.pred small{color:var(--mist);font-size:13px}
+
+/* MARKET */
+.chartsky{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.c{border-radius:16px;padding:18px 20px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);display:grid;gap:6px}
+.c .pr{font-family:var(--fd);font-size:28px;color:var(--gold2)}
+.c b{font-size:16px}
+.c p{font-size:14.5px;color:var(--mist)}
+.c.us{background:linear-gradient(160deg,rgba(232,181,74,.22),rgba(184,38,27,.22));border-color:var(--gold)}
+.angle{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:22px 24px;border-radius:18px;background:var(--paper);color:var(--ink)}
+.angle .note{color:var(--kum);font-size:28px}
+.src{margin-top:14px;font-size:13px;color:var(--mist)}
+
+/* ADS */
+.phones{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;justify-items:center}
+.ph{width:min(280px,100%);display:grid;gap:12px}
+.scr{aspect-ratio:9/16;border-radius:30px;border:9px solid #05030D;overflow:hidden;position:relative;color:#fff;box-shadow:0 30px 60px -24px rgba(0,0,0,.8)}
+.scr .top{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:8px;padding:12px;font-size:12.5px;z-index:2;background:linear-gradient(180deg,rgba(0,0,0,.45),transparent)}
+.scr .top img{width:26px;height:26px;border-radius:50%;background:#fff}
+.scr .body{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px 16px 84px}
+.tight{padding-top:clamp(28px,4vw,48px)!important}
+.scr .hook{font-family:var(--fd);font-size:25px;line-height:1.12}
+.scr .kick{font-size:12px;font-weight:700;color:var(--gold2);letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.scr .bar{position:absolute;left:12px;right:12px;bottom:14px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.95);color:#111;border-radius:10px;padding:8px 10px;font-size:12.5px;font-weight:600}
+.scr .bar span{background:var(--kum);color:#fff;border-radius:7px;padding:5px 10px}
+.a1{background:radial-gradient(circle at 70% 25%,#F2C86B 0,#C8691F 30%,#3A160B 80%)}
+.a1 img.book{position:absolute;top:16%;left:50%;width:52%;transform:translateX(-50%) rotate(-6deg);filter:drop-shadow(0 18px 24px rgba(0,0,0,.5))}
+.a2{background:linear-gradient(170deg,#1B1240,#3A0F1A)}
+.a2 .play{position:absolute;top:30%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.6);display:grid;place-items:center;font-size:24px}
+.a3{background:var(--paper);color:var(--ink)}
+.a3 .hook{font-family:var(--fh);font-size:24px;color:var(--kum)}
+.a3 .kick{color:var(--kum)}
+.ph .why{font-size:14.5px;color:var(--mist);text-align:center}
+.ph .why b{color:var(--gold2);display:block;font-family:var(--fd);font-weight:400;font-size:18px}
+.adnote{margin-top:22px;text-align:center;font-size:13.5px;color:var(--mist)}
+
+/* REPORT */
+.dash{margin-top:36px;background:#fff;color:#1C1530;border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.dash .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 20px;background:#F3EFFA;border-bottom:1px solid #E3DCF2;font-size:14px}
+.dash .hd b{font-family:var(--fd);font-weight:400;font-size:18px}
+.sample{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px dashed #8E84AD;color:#6B6290;border-radius:6px;padding:3px 8px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid #EEE9F7}
+.kpi{padding:18px 20px;border-right:1px solid #EEE9F7}
+.kpi small{color:#6B6290;font-size:13px}
+.kpi b{display:block;font-family:var(--fd);font-weight:400;font-size:clamp(22px,2.4vw,30px);font-variant-numeric:tabular-nums}
+.kpi em{font-style:normal;font-size:12.5px;font-weight:700;color:#0E8A6A}
+.bars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;align-items:end;height:200px;padding:20px 20px 0}
+.bars div{display:grid;gap:6px;align-content:end;justify-items:center;height:100%}
+.bars i{display:block;width:100%;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--saff),var(--kum))}
+.bars span{font-size:12px;color:#6B6290}
+.bars em{font-style:normal;font-size:12px;font-weight:700}
+.dash .ft{padding:14px 20px;font-size:13.5px;color:#6B6290;border-top:1px solid #EEE9F7;display:flex;flex-wrap:wrap;gap:6px 18px}
+
+/* MUHURAT */
+.cal{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--kum)}
+.mo{padding:24px;border-right:1px solid #D8BF93;display:grid;gap:12px;align-content:start}
+.mo:last-child{border-right:0}
+.mo .dv{font-size:20px}
+.mo h3{font-size:24px}
+.mo ul{margin:0;padding-left:18px;color:var(--inkm);font-size:15px;display:grid;gap:5px}
+.fest{background:#F8D6CF;color:var(--kum);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600}
+.fest b{font-family:var(--fh);font-size:17px}
+.promise{margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.promise div{border:1px solid #D8BF93;border-radius:14px;padding:16px;font-size:15px;color:var(--inkm)}
+.promise b{display:block;color:var(--ink);font-family:var(--fd);font-weight:400;font-size:19px}
+
+/* INVESTMENT */
+.inv{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.plan{border-radius:20px;padding:28px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);display:grid;gap:14px;align-content:start;position:relative}
+.plan.rec{background:linear-gradient(160deg,rgba(232,181,74,.18),rgba(184,38,27,.18));border:1.5px solid var(--gold)}
+.plan .badge{justify-self:start;background:var(--gold);color:var(--sky);font-weight:700;border-radius:999px;padding:3px 12px;font-size:13px}
+.plan .amt{font-family:var(--fd);font-size:clamp(34px,4.4vw,48px);color:var(--gold2)}
+.plan .amt small{font-family:var(--fb);font-size:15px;color:var(--mist)}
+.plan .terms{border:1px dashed rgba(232,181,74,.6);border-radius:12px;padding:10px 14px;font-weight:700;color:#fff}
+.plan ul{margin:0;padding-left:18px;color:#D3CAEE;font-size:15.5px;display:grid;gap:5px}
+.fine{margin-top:20px;display:grid;gap:4px;font-size:14px;color:var(--mist)}
+
+/* PRESENTERS + SANKALP */
+.pres{margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pc{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;padding:24px;border-radius:20px;background:#FBF1DC;border:1px solid #D8BF93}
+.av{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-family:var(--fd);font-size:34px;color:#FFF3D6;background:radial-gradient(circle at 35% 30%,#E2533F,#8E1A12);border:3px solid var(--gold)}
+.pc h3{font-size:26px}
+.pc .role{color:var(--kum);font-weight:700}
+.pc p{color:var(--inkm);font-size:15px;margin-top:8px}
+.pc dl{margin:12px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14.5px}
+.pc dt{font-weight:700;color:var(--inkm);font-size:12.5px;padding-top:2px}
+.pc dd{margin:0}
+.sankalp{margin:48px auto 0;max-width:720px;background:#FFF8E7;border:2px solid var(--kum);outline:1px solid var(--kum);outline-offset:6px;padding:34px 32px;color:var(--ink);transform:rotate(-.6deg);box-shadow:0 30px 60px -30px rgba(44,20,12,.6);position:relative}
+.sankalp .dv{text-align:center;font-size:18px}
+.sankalp h3{text-align:center;font-size:clamp(26px,3vw,34px);margin-top:4px}
+.sankalp p{margin-top:16px;font-size:17px;line-height:2}
+.fill{font-family:var(--fh);font-size:23px;color:#1F3A8A;border-bottom:1.5px solid var(--ink);padding:0 6px}
+.sk{display:grid;gap:6px;margin-top:8px}
+.sk label{display:flex;gap:10px;align-items:center;font-size:16.5px;cursor:pointer}
+.sk input{width:20px;height:20px;accent-color:var(--kum)}
+.sig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;font-size:12.5px;font-weight:700;color:var(--inkm);text-transform:uppercase;letter-spacing:.06em}
+.sig span{border-top:1.5px solid var(--ink);padding-top:6px}
+.stamp{position:absolute;right:26px;top:26px;width:96px;height:96px;border-radius:50%;border:3px double var(--kum);color:var(--kum);display:grid;place-items:center;text-align:center;font-family:var(--fd);font-size:12.5px;line-height:1.2;transform:rotate(14deg);opacity:.85;padding:8px}
+.next{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.next div{border-top:2px solid var(--kum);padding-top:12px;font-size:15px;color:var(--inkm)}
+.next b{display:block;font-family:var(--fd);font-weight:400;font-size:20px;color:var(--ink)}
+.foot{background:#09061A;color:var(--mist);font-size:13.5px;text-align:center;padding:22px max(18px,4vw)}
+
+@media (max-width:960px){
+  .hero{min-height:auto;padding-block:56px 72px}
+  .hero .wrap,.k-grid,.axis{grid-template-columns:1fr}
+  .wheel{width:min(420px,100%)}
+  .grahas,.phones,.chartsky{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cal{grid-template-columns:1fr}.mo{border-right:0;border-bottom:1px solid #D8BF93}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .doshas,.grahas,.phones,.chartsky,.inv,.pres,.promise,.next{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .who div{grid-template-columns:1fr;gap:0}
+  .pc{grid-template-columns:1fr}
+  .angle{grid-template-columns:1fr}
+  .stamp{position:static;margin:0 auto 10px}
+  .sig{grid-template-columns:1fr}
+  .bars{gap:6px}
+}
+@media (prefers-reduced-motion:reduce){.spin,.orbit{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="agency"><div class="wrap">
+  <div class="ag"><i>B</i><b>Build My AI Freedom</b></div>
+  <span><em>Proposal</em>#2026-002</span><span><em>Web</em>To be added</span><span><em>Email</em>To be added</span><span><em>Phone</em>To be added</span>
+</div></div>
+
+<nav class="nav" aria-label="Proposal sections"><div class="wrap">
+  <a href="#kundli">Kundli</a><a href="#dosha">Doshas</a><a href="#navagraha">Navagraha</a><a href="#axis">Rahu–Ketu budget</a><a href="#sky">Competitors</a><a href="#ads">Ad concepts</a><a href="#report">Weekly report</a><a href="#muhurat">90 days</a><a href="#dakshina">Investment</a><a href="#sankalp">Sankalp</a>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero sky band">
+  <div class="stars"></div>
+  <div class="wrap">
+    <div>
+      <p class="dv">॥ श्री गणेशाय नमः ॥</p>
+      <h1 style="margin-top:14px">Antarjyoti's <em>Growth Kundli</em></h1>
+      <p class="sub">A performance marketing reading for the Inner Light Report: where the chart is strong, which doshas block your ads, and how nine grahas of paid growth bring seekers to your door.</p>
+      <dl class="who">
+        <div><dt>Prepared for</dt><dd><b>Smt. Shriya Pai &amp; Shri. Manish Bhayani</b><br>Co-founders &amp; Directors, Aryaman Gurukul of Vedic Studies LLP</dd></div>
+        <div><dt>Read by</dt><dd><b>Palash &amp; Nitin</b><br>Build My AI Freedom</dd></div>
+      </dl>
+      <div class="chips"><span>Meta Ads</span><span>Google Ads</span><span>YouTube Ads</span><span>Tracking &amp; reporting</span></div>
+    </div>
+    <div class="wheel" aria-hidden="true">
+      <svg viewBox="0 0 500 500" class="spin"><g fill="none" stroke="#E8B54A">
+        <circle cx="250" cy="250" r="240" stroke-opacity=".5"/><circle cx="250" cy="250" r="200" stroke-opacity=".35"/><circle cx="250" cy="250" r="150" stroke-opacity=".25"/>
+        <g id="spokes" stroke-opacity=".3"></g></g><g id="signs" font-family="Tiro Devanagari Hindi, serif" font-size="17" fill="#F6D98C" text-anchor="middle"></g></svg>
+      <svg viewBox="0 0 500 500" class="orbit"><g id="planets"></g></svg>
+      <div class="core"><img src="assets/aj-logo.png" alt=""></div>
+    </div>
+  </div>
+  <p class="scrollcue">Scroll to read the chart ↓</p>
+</header>
+
+<!-- KUNDLI -->
+<section class="band patrika frame-red" id="kundli">
+  <div class="wrap">
+    <p class="dv">प्रथम अध्याय · Chapter one</p>
+    <h2 style="margin-top:8px">Your marketing kundli, today</h2>
+    <p class="lede">We read antarjyoti.co.in, its code, your Instagram and the market on 8 December 2026, and placed each finding in a house of the funnel.</p>
+    <div class="k-grid">
+      <div>
+        <div class="kundli"><svg viewBox="0 0 440 440" role="img" aria-label="Kundli chart with twelve funnel houses">
+          <rect x="6" y="6" width="428" height="428" fill="none" stroke="#B8261B" stroke-width="2.5"/>
+          <path d="M6 6 L434 434 M434 6 L6 434 M220 6 L434 220 L220 434 L6 220 Z" fill="none" stroke="#B8261B" stroke-width="1.6"/>
+          <g id="kh" font-family="Mukta, sans-serif" text-anchor="middle"></g></svg></div>
+        <div class="k-legend"><span><i style="background:#1F9A88"></i>Strength</span><span><i style="background:#B8261B"></i>Dosha</span><span><i style="background:#C98A00"></i>Ads will build</span></div>
+      </div>
+      <div class="houses" id="houses"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOSHA -->
+<section class="band sky" id="dosha">
+  <div class="stars"></div>
+  <div class="wrap" style="position:relative">
+    <p class="dv">द्वितीय अध्याय · Chapter two</p>
+    <h2 style="margin-top:8px">Four doshas that would waste ad money</h2>
+    <p class="lede">Found on your live landing page. Each one says who fixes it: our team, or yours. We run ads; we don't rebuild your website.</p>
+    <div class="doshas">
+      <div class="dosha"><span class="seal">दोष १</span><small>Most critical</small><h3>The ads would fly blind</h3><p>No Meta Pixel, Conversions API, Google Analytics, Tag Manager or Google Ads tag on the page or in its script. Meta and Google cannot learn who buys, and nobody can be retargeted.</p><div class="owner"><span class="own us">We fix this</span><span class="note">Tracking setup in week 1, before spend</span></div></div>
+      <div class="dosha"><span class="seal">दोष २</span><small>Trust</small><h3>A countdown that restarts</h3><p>"Ends in 14:45" begins again at 14:45 on every visit and resets at zero. Paid visitors return and notice. False urgency is also a listed dark pattern in India's 2023 consumer guidelines.</p><div class="owner"><span class="own you">Your team</span><span class="note">We'll run real, dated festival offers instead</span></div></div>
+      <div class="dosha"><span class="seal">दोष ३</span><small>Conversion</small><h3>Verify email, then pay</h3><p>Name, email and phone, then "Continue → Verify Email" before payment. Each extra step before paying costs buyers from paid traffic.</p><div class="owner"><span class="own you">Your team</span><span class="note">We'll show the drop-off in our reports</span></div></div>
+      <div class="dosha"><span class="seal">दोष ४</span><small>Proof</small><h3>Thin proof for strangers</h3><p>"4.9★ seeker satisfaction" has no count or source, and the linked Instagram shows 41 followers. Cold audiences check before they pay ₹599.</p><div class="owner"><span class="own us">We handle in ads</span><span class="note">Testimonial and founder ads carry the proof</span></div></div>
+    </div>
+    <div class="scopebar"><b>Our scope, clearly</b><span>✓ Meta, Google &amp; YouTube ads</span><span>✓ Ad creatives &amp; copy</span><span>✓ Tracking &amp; conversion setup</span><span>✓ Reporting</span><span>✗ Website or landing page changes</span><span>✗ Automation</span><span>✗ Organic social media</span></div>
+  </div>
+</section>
+
+<!-- NAVAGRAHA -->
+<section class="band sky tight" id="navagraha">
+  <div class="wrap">
+    <p class="dv">तृतीय अध्याय · Chapter three</p>
+    <h2 style="margin-top:8px">The Navagraha of performance marketing</h2>
+    <p class="lede">Nine levers we manage every week. Rahu and Ketu, the heart of your report, are the heart of our plan too.</p>
+    <div class="grahas" id="grahas"></div>
+  </div>
+</section>
+
+<!-- AXIS -->
+<section class="band patrika frame-red" id="axis">
+  <div class="wrap">
+    <p class="dv">चतुर्थ अध्याय · Chapter four</p>
+    <h2 style="margin-top:8px">Balance your Rahu–Ketu budget</h2>
+    <p class="lede">Drag the axis. Rahu hungers for new seekers; Ketu returns to those who already know you. Every figure is an example to plan with, not a prediction: real costs come from tracked data.</p>
+    <div class="axis">
+      <div class="ax-card">
+        <div class="ends"><div><span class="sym" style="font-family:var(--fdv)">रा</span><b>Rahu</b><small>New seekers: cold Meta &amp; Google audiences</small></div><div class="r"><span class="sym" style="font-family:var(--fdv)">के</span><b>Ketu</b><small>Retargeting: viewers, visitors, past buyers</small></div></div>
+        <div class="track" id="track" style="--p:70%"><input type="range" id="ax" min="40" max="90" value="70" aria-label="Share of budget for new seekers (Rahu)"><span class="knob"></span></div>
+        <div class="split"><span id="o-rahu"></span><span id="o-ketu"></span></div>
+        <div class="sl"><span class="row">Monthly ad budget <output id="o-spend"></output></span><input type="range" id="spend" min="25000" max="500000" step="5000" value="100000"></div>
+        <div class="sl"><span class="row">Cost per ₹599 sale from new seekers <output id="o-cpa"></output></span><input type="range" id="cpa" min="200" max="900" step="10" value="450"></div>
+        <div class="sl"><span class="row">Buyers who add a session or combo <output id="o-up"></output></span><input type="range" id="up" min="0" max="30" step="1" value="10"></div>
+      </div>
+      <div class="pred" aria-live="polite">
+        <small>Example month · not a forecast</small>
+        <div class="big" id="r-rev"></div>
+        <div class="k"><span>Report sales</span><b id="r-sales"></b></div>
+        <div class="k"><span>Sessions &amp; combos</span><b id="r-up"></b></div>
+        <div class="k"><span>Blended cost per sale</span><b id="r-bcpa"></b></div>
+        <div class="k"><span>Return on ad spend</span><b id="r-roas"></b></div>
+        <div class="k"><span>Break-even cost per sale</span><b id="r-be"></b></div>
+        <small>Assumes retargeting (Ketu) sales cost 40% of new-seeker sales and upsells average ₹1,849. Before GST, payment fees and our fee.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKY / COMPETITORS -->
+<section class="band sky" id="sky">
+  <div class="stars"></div>
+  <div class="wrap" style="position:relative">
+    <p class="dv">पञ्चम अध्याय · Chapter five</p>
+    <h2 style="margin-top:8px">Other stars in the same sky</h2>
+    <p class="lede">What a seeker finds when they compare. Prices from each seller's public page on 8 December 2026.</p>
+    <div class="chartsky">
+      <div class="c us"><b>Antarjyoti</b><span class="pr">₹599 → ₹1,999</span><p>Rahu–Ketu karmic axis, guided questions, 8+ languages, plus a 1-on-1 Margdarshak.</p></div>
+      <div class="c"><b>Astro Arun Pandit</b><span class="pr">₹499</span><p>Soul Purpose Report, 21 pages, from birth details (listed at ₹1,999).</p></div>
+      <div class="c"><b>Astroica</b><span class="pr">₹699 + GST</span><p>Rahu–Ketu transit report: predictions and remedies.</p></div>
+      <div class="c"><b>OnlineJyotish</b><span class="pr">≈ ₹499</span><p>Automated 400+ page PDF; says no consultation.</p></div>
+      <div class="c"><b>IndAstro</b><span class="pr">₹3,430</span><p>Life Purpose report, Atmakaraka-based, 12 pages.</p></div>
+      <div class="c"><b>Freelancers</b><span class="pr">≈ $50</span><p>Manual life-purpose readings on Fiverr.</p></div>
+    </div>
+    <div class="angle"><p class="note">Our ad angle</p><p>They sell predictions. You sell self-understanding: why patterns repeat, what drains you, what your soul wants, and a guide to walk you through it. Every ad leads with that.</p></div>
+    <p class="src">Sources: astroarunpandit.org · astroica.com · onlinejyotish.com · indastro.com · fiverr.com. Competitors' live ads in Meta's Ad Library are reviewed in week 1.</p>
+  </div>
+</section>
+
+<!-- ADS -->
+<section class="band sky tight" id="ads">
+  <div class="wrap">
+    <p class="dv">षष्ठ अध्याय · Chapter six</p>
+    <h2 style="margin-top:8px">Three ads we'd launch first</h2>
+    <p class="lede">Reels-first, in Hindi and English, written within Meta's rule against assuming things about the viewer.</p>
+    <div class="phones">
+      <div class="ph"><div class="scr a1"><div class="top"><img src="assets/aj-logo.png" alt=""><span><b>antarjyoti</b> · Sponsored</span></div><img class="book" src="assets/aj-report.webp" alt=""><div class="body"><span class="kick">Rahu–Ketu insight</span><span class="hook">Some patterns repeat for a reason.</span></div><div class="bar">30+ page report · ₹599<span>Get report</span></div></div><p class="why"><b>Rahu · new seekers</b>Curiosity hook on repeating patterns</p></div>
+      <div class="ph"><div class="scr a2"><div class="top"><img src="assets/aj-logo.png" alt=""><span><b>antarjyoti</b> · Sponsored</span></div><span class="play">▶</span><div class="body"><span class="kick">Aryaman Gurukul</span><span class="hook">Smt. Shriya Pai &amp; Shri. Manish Bhayani on the Rahu–Ketu axis.</span></div><div class="bar">Hindi · English<span>Watch</span></div></div><p class="why"><b>Rahu · trust</b>Founder-led video from your explainer</p></div>
+      <div class="ph"><div class="scr a3"><div class="top" style="background:none"><img src="assets/aj-logo.png" alt=""><span style="color:var(--ink)"><b>antarjyoti</b> · Sponsored</span></div><div class="body"><span class="kick">Seeker story</span><span class="hook">"This report was like looking at a mirror."</span><span style="margin-top:8px;font-size:13px">Ms. Sonali Belge</span></div><div class="bar">Combo · ₹1,999<span>Book now</span></div></div><p class="why"><b>Ketu · retargeting</b>Real testimonial, combo offer to warm viewers</p></div>
+    </div>
+    <p class="adnote">Proposed ad concepts. Only testimonials you approve go into ads.</p>
+  </div>
+</section>
+
+<!-- REPORT -->
+<section class="band patrika frame-red" id="report">
+  <div class="wrap">
+    <p class="dv">सप्तम अध्याय · Chapter seven</p>
+    <h2 style="margin-top:8px">Your Monday report</h2>
+    <p class="lede">Every week you get the numbers that matter: spend, sales, cost per sale, return and upsells. Here is the format, with sample figures.</p>
+    <div class="dash">
+      <div class="hd"><b>Antarjyoti · Week 6</b><span class="sample">Sample data</span></div>
+      <div class="kpis">
+        <div class="kpi"><small>Ad spend</small><b>₹24,800</b><em>Meta + Google</em></div>
+        <div class="kpi"><small>Report sales</small><b>58</b><em>▲ 12% vs last week</em></div>
+        <div class="kpi"><small>Cost per sale</small><b>₹428</b><em>▼ ₹37</em></div>
+        <div class="kpi"><small>Sessions &amp; combos</small><b>7</b><em>₹12,943</em></div>
+        <div class="kpi"><small>ROAS</small><b>1.92×</b><em>▲ 0.18</em></div>
+      </div>
+      <div class="bars" id="bars"></div>
+      <div class="ft"><span>Best ad: "Some patterns repeat" reel (Hindi)</span><span>Paused: 2 static ads above target cost</span><span>Next week: scale Ketu retargeting by 20%</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MUHURAT -->
+<section class="band patrika tight" id="muhurat">
+  <div class="wrap">
+    <p class="dv">अष्टम अध्याय · Chapter eight</p>
+    <h2 style="margin-top:8px">The 90-day muhurat</h2>
+    <p class="lede">Real festival windows replace a fake timer: honest urgency that seekers believe. Exact dates confirmed with your Panchang before launch.</p>
+    <div class="cal">
+      <div class="mo"><span class="dv">मास १ · Month 1</span><h3>Setup &amp; first tests</h3><p class="fest"><b>Makar Sankranti</b> · "new beginnings" offer window</p><ul><li>Pixel, Conversions API, GA4, Google Ads tags</li><li>Competitor ad review in Meta Ad Library</li><li>6–9 ad creatives, 3 angles, Hindi + English</li><li>Meta tests + Google search for intent and brand</li><li>Weekly report from week 2</li></ul></div>
+      <div class="mo"><span class="dv">मास २ · Month 2</span><h3>Optimise</h3><p class="fest"><b>Vasant Panchami</b> · learning &amp; clarity theme</p><ul><li>Pause losers, scale winners</li><li>Ketu retargeting + combo upsell ads live</li><li>Regional-language ad sets</li><li>New creatives from best hooks</li></ul></div>
+      <div class="mo"><span class="dv">मास ३ · Month 3</span><h3>Scale</h3><p class="fest"><b>Maha Shivratri</b> · inner light campaign</p><ul><li>Raise budget on proven campaigns</li><li>Buyer lookalikes, YouTube if it pays</li><li>"Report for your partner or child" ads</li><li>Quarter review and next plan</li></ul></div>
+    </div>
+    <div class="promise">
+      <div><b>We promise</b>Clean tracking, steady testing, honest weekly numbers.</div>
+      <div><b>We don't promise</b>Guaranteed sales or ROAS before real data exists.</div>
+      <div><b>You own</b>Ad accounts, pixels, audiences and creatives, in your name.</div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="band sky" id="dakshina">
+  <div class="stars"></div>
+  <div class="wrap" style="position:relative">
+    <p class="dv">नवम अध्याय · Chapter nine</p>
+    <h2 style="margin-top:8px">Investment</h2>
+    <p class="lede">Our performance marketing fee. Your ad budget is separate and paid directly to Meta and Google.</p>
+    <div class="inv">
+      <div class="plan"><h3>One-month engagement</h3><span class="amt">₹ __,___ <small>/ month</small></span><p class="terms">1 month · 100% payment upfront</p><ul><li>Tracking &amp; conversion setup</li><li>Meta + Google campaigns built and managed</li><li>Ad creatives for 3 angles</li><li>Weekly reports + month-end review</li></ul></div>
+      <div class="plan rec"><span class="badge">Recommended</span><h3>Three-month retainer</h3><span class="amt">₹ __,___ <small>/ month × 3</small></span><p class="terms">3-month retainer · 50% advance</p><ul><li>Everything in the one-month plan</li><li>Rahu–Ketu budget optimisation, months 2–3</li><li>Retargeting, upsell &amp; lookalike campaigns</li><li>Festival campaigns from the muhurat calendar</li><li>Quarter review and next-quarter plan</li></ul></div>
+    </div>
+    <div class="fine"><span>Fees are placeholders; final figures shared on our call. GST as applicable.</span><span>Recommended starting ad budget: ₹ __,___ per month, agreed together.</span></div>
+  </div>
+</section>
+
+<!-- PRESENTERS + SANKALP -->
+<section class="band patrika frame-red" id="sankalp">
+  <div class="wrap">
+    <p class="dv">दशम अध्याय · Chapter ten</p>
+    <h2 style="margin-top:8px">Your Margdarshaks for growth</h2>
+    <div class="pres">
+      <div class="pc"><div class="av">P</div><div><h3>Palash</h3><p class="role">Founder &amp; Growth Strategist · Build My AI Freedom</p><p>Owns the strategy and the numbers: offer, budget split and what every rupee of spend returns.</p><dl><dt>Phone</dt><dd>To be added</dd><dt>Email</dt><dd>To be added</dd><dt>LinkedIn</dt><dd>To be added</dd></dl></div></div>
+      <div class="pc"><div class="av">N</div><div><h3>Nitin</h3><p class="role">Head of Performance Marketing · Build My AI Freedom</p><p>Runs Meta, Google and YouTube day to day: tracking, campaigns, testing and the Monday report.</p><dl><dt>Phone</dt><dd>To be added</dd><dt>Email</dt><dd>To be added</dd><dt>LinkedIn</dt><dd>To be added</dd></dl></div></div>
+    </div>
+    <div class="sankalp">
+      <span class="stamp">Build My AI Freedom · Ready to begin</span>
+      <p class="dv">॥ सङ्कल्प पत्र ॥</p>
+      <h3>Sankalp Patra</h3>
+      <p>We, <span class="fill">Shriya Pai &amp; Manish Bhayani</span>, take the sankalp to grow Antarjyoti with:</p>
+      <div class="sk">
+        <label for="s1"><input type="checkbox" id="s1" checked> Meta &amp; Google performance marketing</label>
+        <label for="s2"><input type="checkbox" id="s2"> One-month engagement (100% upfront)</label>
+        <label for="s3"><input type="checkbox" id="s3" checked> Three-month retainer (50% advance)</label>
+      </div>
+      <div class="sig"><span>For Antarjyoti</span><span>Palash &amp; Nitin</span><span>Date</span></div>
+    </div>
+    <div class="next">
+      <div><b>1 · Review call</b>Walk through this reading together.</div>
+      <div><b>2 · Choose a plan</b>Fees and ad budget confirmed in writing.</div>
+      <div><b>3 · Week 1</b>Ad account access, tracking, creative brief.</div>
+    </div>
+  </div>
+</section>
+<p class="foot">Build My AI Freedom · Proposal #2026-002 for Aryaman Gurukul of Vedic Studies LLP (Antarjyoti) · Landing page reviewed 8 December 2026 · Ad concepts, report and calculator figures are examples</p>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+/* hero wheel */
+const SG=["मेष","वृष","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुम्भ","मीन"];
+let sp="",sg="";
+for(let i=0;i<12;i++){const a=(i*30-90)*Math.PI/180,b=((i+.5)*30-90)*Math.PI/180;
+ sp+=`<line x1="${250+150*Math.cos(a)}" y1="${250+150*Math.sin(a)}" x2="${250+240*Math.cos(a)}" y2="${250+240*Math.sin(a)}"/>`;
+ sg+=`<text x="${250+220*Math.cos(b)}" y="${256+220*Math.sin(b)}">${SG[i]}</text>`;}
+$("spokes").innerHTML=sp;$("signs").innerHTML=sg;
+const PL=[["#F7B23B",0],["#EDE6FF",40],["#E2533F",80],["#33C2AE",120],["#F6D98C",160],["#F5C2E0",200],["#7C8CF8",240],["#B9AEDB",280],["#C8691F",320]];
+$("planets").innerHTML=PL.map(([c,d])=>{const a=(d-90)*Math.PI/180;const x=250+178*Math.cos(a),y=250+178*Math.sin(a);
+ return `<circle cx="${x}" cy="${y}" r="15" fill="${c}" opacity=".18"/><circle cx="${x}" cy="${y}" r="7.5" fill="${c}"/>`}).join("");
+/* kundli */
+const H=[
+ {n:1,t:"Offer",s:"ok",d:"₹599 report in 3 minutes: a clear first purchase."},
+ {n:2,t:"Price ladder",s:"ok",d:"₹599 → ₹1,699 session → ₹1,999 combo."},
+ {n:3,t:"Ad creatives",s:"b",d:"Video, testimonials and founders ready to use."},
+ {n:4,t:"Landing page",s:"ok",d:"Rich, bilingual, report previews."},
+ {n:5,t:"Tracking",s:"bad",d:"No Pixel, GA4, Tag Manager or Google Ads tag."},
+ {n:6,t:"Checkout",s:"bad",d:"Email verification before payment."},
+ {n:7,t:"Proof",s:"b",d:"8 testimonials; 4.9★ has no count."},
+ {n:8,t:"Urgency",s:"bad",d:"Countdown restarts every visit."},
+ {n:9,t:"Audiences",s:"b",d:"Seekers 25–55, Hindi, English, regional."},
+ {n:10,t:"Reach",s:"bad",d:"Linked Instagram: 41 followers."},
+ {n:11,t:"Upsell",s:"b",d:"Session, combo, report for family."},
+ {n:12,t:"Reporting",s:"b",d:"Revenue, cost per sale, ROAS weekly."}];
+const DOT={ok:"#1F9A88",bad:"#B8261B",b:"#C98A00"},TAG={ok:["t-ok","Strength"],bad:["t-bad","Dosha"],b:["t-b","Ads build"]};
+const DN=["१","२","३","४","५","६","७","८","९","१०","११","१२"];
+const P={1:[220,118],2:[112,54],3:[52,118],4:[118,220],5:[52,322],6:[112,388],7:[220,322],8:[328,388],9:[388,322],10:[322,220],11:[388,118],12:[328,54]};
+const BIG=new Set([1,4,7,10]);
+$("kh").innerHTML=H.map(h=>{const [x,y]=P[h.n],big=BIG.has(h.n);
+ return `<text x="${x}" y="${y-(big?30:20)}" fill="#B8261B" font-family="Tiro Devanagari Hindi, serif" font-size="${big?18:13}">${DN[h.n-1]}</text>`+
+ `<circle cx="${x}" cy="${y-(big?12:6)}" r="${big?6.5:5}" fill="${DOT[h.s]}"/>`+
+ `<text x="${x}" y="${y+(big?14:12)}" fill="#2C140C" font-size="${big?17:12.5}" font-weight="600">${esc(h.t)}</text>`}).join("");
+$("houses").innerHTML=H.map(h=>`<div class="h"><span class="n">${DN[h.n-1]}</span><span><b>${esc(h.t)}</b><p>${esc(h.d)}</p></span><span class="tag ${TAG[h.s][0]}">${TAG[h.s][1]}</span></div>`).join("");
+/* navagraha */
+const G=[
+ ["सू","#F7B23B","Surya","Offer & demand","The ₹599 report is the sun of the account: one clear offer every ad points to.",0],
+ ["चं","#EDE6FF","Chandra","Emotion in creative","Hooks about repeating patterns, relationships and inner calm that stop the scroll.",0],
+ ["मं","#E2533F","Mangal","Budget & bidding","Daily budgets, bid strategy and when to push or hold spend.",0],
+ ["बु","#33C2AE","Budh","Tracking & data","Pixel, Conversions API, GA4 and Google Ads conversions with purchase value.",0],
+ ["गु","#F6D98C","Guru","Upsell value","Session and combo campaigns that lift what each buyer is worth.",0],
+ ["शु","#F5C2E0","Shukra","Visual craft","Reels, carousels and statics in your saffron-and-gold brand.",0],
+ ["श","#7C8CF8","Shani","Discipline & reports","Weekly testing rules, honest reports, no vanity numbers.",0],
+ ["रा","#B8261B","Rahu","New seekers","Prospecting on Meta, Google and YouTube to reach people who have never heard of you.",1],
+ ["के","#C8691F","Ketu","Retargeting","Returning to video viewers, visitors and past buyers with proof and the combo.",1]];
+$("grahas").innerHTML=G.map(g=>`<div class="g${g[5]?' hl':''}"><span class="orb" style="--c:${g[1]}">${g[0]}</span><h3>${g[2]}</h3><p class="lev">${esc(g[3])}</p><p>${esc(g[4])}</p></div>`).join("");
+/* report bars */
+const B=[6,7,8,9,8,11,9],D=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+$("bars").innerHTML=B.map((v,i)=>`<div><em>${v}</em><i style="height:${v/11*140}px"></i><span>${D[i]}</span></div>`).join("");
+/* axis calculator */
+function calc(){const r=+$("ax").value,sp=+$("spend").value,cpa=+$("cpa").value,up=+$("up").value;
+ $("track").style.setProperty("--p",((r-40)/50*100)+"%");
+ const rs=sp*r/100,ks=sp-rs,sales=Math.floor(rs/cpa+ks/(cpa*0.4)),ups=Math.round(sales*up/100),rev=sales*599+ups*1849;
+ $("o-rahu").textContent="Rahu "+r+"% · "+inr(rs);$("o-ketu").textContent="Ketu "+(100-r)+"% · "+inr(ks);
+ $("o-spend").textContent=inr(sp);$("o-cpa").textContent=inr(cpa);$("o-up").textContent=up+"%";
+ $("r-rev").textContent=inr(rev);$("r-sales").textContent=sales.toLocaleString("en-IN");$("r-up").textContent=ups.toLocaleString("en-IN");
+ $("r-bcpa").textContent=sales?inr(sp/sales):"–";$("r-roas").textContent=(rev/sp).toFixed(2)+"×";$("r-be").textContent=inr(599+1849*up/100);}
+["ax","spend","cpa","up"].forEach(id=>$(id).addEventListener("input",calc));calc();
+}
+</script>
+</body>
+</html>
